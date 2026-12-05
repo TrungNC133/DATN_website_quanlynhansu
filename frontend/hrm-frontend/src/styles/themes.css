@@ -1,0 +1,729 @@
+/* ==========================================================================
+   Hệ thống Theme HRM theo thuộc tính [data-theme] trên thẻ <html>
+   - "modern": giữ nguyên 100% diện mạo gốc (KHÔNG có bất kỳ rule ghi đè nào).
+   - "classic": giấy kem ấm, chữ serif (Merriweather), đỏ rượu vang & vàng đồng.
+   - "cyberpunk": nền tối sâu, cyan/magenta/vàng neon, tiêu đề JetBrains Mono.
+   - "grimdark": xám tro sắt gỉ, đỏ máu, vàng đồng cổ, tiêu đề Cinzel/EB Garamond.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. THEME CLASSIC (Nền sáng giấy kem, chữ nâu đậm, đỏ rượu vang & vàng đồng)
+   -------------------------------------------------------------------------- */
+[data-theme="classic"] {
+  color-scheme: light;
+  --bg-page: #f5efe2;
+  --bg-surface: #fdfaf3;
+  --bg-surface-alt: #f0e7d5;
+  --bg-elevated: #e6dac3;
+  --bg-hover: #efe4ce;
+  --bg-sidebar-from: #4a1525;
+  --bg-sidebar-to: #2d0c16;
+  --bg-header: #3c101d;
+  --text-primary: #2b1e16;
+  --text-secondary: #533e30;
+  --text-muted: #6e5948;
+  --border-color: #d8ccb4;
+  --accent: #7a1c36;
+  --accent-hover: #5e1328;
+  --accent-gold: #b8893c;
+  --shadow-card: 0 2px 10px rgba(74, 21, 37, 0.08);
+  --font-body: 'Merriweather', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Merriweather', Georgia, 'Times New Roman', serif;
+}
+
+[data-theme="classic"],
+[data-theme="classic"] body,
+[data-theme="classic"] .font-sans {
+  font-family: var(--font-body) !important;
+  background-color: var(--bg-page) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="classic"] ::selection {
+  background-color: #7a1c36;
+  color: #fdfaf3;
+}
+
+[data-theme="classic"] header {
+  background: var(--bg-header) !important;
+  border-bottom: 2px solid var(--accent-gold) !important;
+  color: #fdf8ee !important;
+}
+
+[data-theme="classic"] aside {
+  background: linear-gradient(180deg, var(--bg-sidebar-from), var(--bg-sidebar-to)) !important;
+  border-right: 1px solid #632436 !important;
+  color: #ebdcca !important;
+}
+
+[data-theme="classic"] aside .bg-white {
+  background-color: #fdfaf3 !important;
+  color: #4a1525 !important;
+  border-left: 3px solid var(--accent-gold) !important;
+}
+
+[data-theme="classic"] aside .text-\[\#1a365d\] {
+  color: #4a1525 !important;
+}
+
+[data-theme="classic"] .bg-slate-100,
+[data-theme="classic"] .bg-gray-100,
+[data-theme="classic"] .bg-\[\#f1f5f9\],
+[data-theme="classic"] .bg-\[\#f8fafc\],
+[data-theme="classic"] main {
+  background-color: var(--bg-page) !important;
+}
+
+[data-theme="classic"] .bg-white {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border-color) !important;
+  box-shadow: var(--shadow-card);
+}
+
+[data-theme="classic"] .bg-slate-50,
+[data-theme="classic"] .bg-slate-50\/40,
+[data-theme="classic"] .bg-slate-50\/70,
+[data-theme="classic"] .bg-slate-50\/80,
+[data-theme="classic"] .bg-gray-50,
+[data-theme="classic"] .bg-gray-50\/60,
+[data-theme="classic"] .bg-\[\#f0f9ff\],
+[data-theme="classic"] .bg-\[\#eef7ff\] {
+  background-color: var(--bg-surface-alt) !important;
+}
+
+[data-theme="classic"] .bg-slate-200,
+[data-theme="classic"] .bg-gray-200 {
+  background-color: var(--bg-elevated) !important;
+}
+
+[data-theme="classic"] .text-slate-900,
+[data-theme="classic"] .text-slate-800,
+[data-theme="classic"] .text-gray-900,
+[data-theme="classic"] .text-gray-800,
+[data-theme="classic"] .text-black,
+[data-theme="classic"] .text-sky-950 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="classic"] .text-slate-700,
+[data-theme="classic"] .text-slate-600,
+[data-theme="classic"] .text-gray-700,
+[data-theme="classic"] .text-gray-600 {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="classic"] .text-slate-500,
+[data-theme="classic"] .text-slate-400,
+[data-theme="classic"] .text-gray-500,
+[data-theme="classic"] .text-gray-400 {
+  color: var(--text-muted) !important;
+}
+
+[data-theme="classic"] .border-slate-200,
+[data-theme="classic"] .border-slate-200\/80,
+[data-theme="classic"] .border-slate-200\/90,
+[data-theme="classic"] .border-slate-100,
+[data-theme="classic"] .border-slate-300,
+[data-theme="classic"] .border-gray-100,
+[data-theme="classic"] .border-gray-200,
+[data-theme="classic"] .border-gray-300,
+[data-theme="classic"] .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+[data-theme="classic"] .divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="classic"] .bg-gradient-to-r.from-\[\#132968\],
+[data-theme="classic"] .bg-gradient-to-r.from-\[\#4338ca\],
+[data-theme="classic"] .bg-gradient-to-r.from-\[\#4f46e5\],
+[data-theme="classic"] .bg-gradient-to-br.from-\[\#0f172a\] {
+  background-image: linear-gradient(135deg, #4a1525, #7a1c36) !important;
+  color: #fdf8ee !important;
+}
+
+[data-theme="classic"] .bg-indigo-600,
+[data-theme="classic"] .bg-\[\#0284c7\],
+[data-theme="classic"] .bg-blue-600 {
+  background-color: var(--accent) !important;
+  color: #fdf8ee !important;
+}
+
+[data-theme="classic"] .bg-indigo-600:hover,
+[data-theme="classic"] .bg-\[\#0284c7\]:hover,
+[data-theme="classic"] .bg-blue-600:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+[data-theme="classic"] .text-indigo-600,
+[data-theme="classic"] .text-sky-600,
+[data-theme="classic"] .text-blue-600,
+[data-theme="classic"] .text-\[\#0284c7\] {
+  color: #7a1c36 !important;
+}
+
+[data-theme="classic"] input,
+[data-theme="classic"] select,
+[data-theme="classic"] textarea {
+  background-color: #fffdf8 !important;
+  color: var(--text-primary) !important;
+  border-color: #cbbba0 !important;
+}
+
+[data-theme="classic"] input:disabled,
+[data-theme="classic"] select:disabled,
+[data-theme="classic"] textarea:disabled,
+[data-theme="classic"] input[readonly] {
+  background-color: #efe6d4 !important;
+  color: #6e5948 !important;
+}
+
+[data-theme="classic"] table thead tr {
+  background-color: #ece1cb !important;
+  color: #3c101d !important;
+}
+
+[data-theme="classic"] table tbody tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+[data-theme="classic"] header .text-white,
+[data-theme="classic"] aside .text-white,
+[data-theme="classic"] button.text-white,
+[data-theme="classic"] .bg-gradient-to-r .text-white {
+  color: #fdfaf3 !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. KHAI BÁO BIẾN CHO 2 THEME TỐI: CYBERPUNK & GRIMDARK
+   -------------------------------------------------------------------------- */
+[data-theme="cyberpunk"] {
+  color-scheme: dark;
+  --bg-page: #090b14;
+  --bg-surface: #111626;
+  --bg-surface-alt: #171e33;
+  --bg-elevated: #202a46;
+  --bg-hover: #1e2947;
+  --bg-input: #0c1222;
+  --bg-input-disabled: #141b30;
+  --bg-sidebar-from: #070912;
+  --bg-sidebar-to: #10162b;
+  --bg-header: #060811;
+  --sidebar-active-bg: rgba(0, 212, 255, 0.16);
+  --sidebar-active-text: #5eead4;
+  --sidebar-active-border: #00d4ff;
+  --text-primary: #eaf6ff;
+  --text-secondary: #c2d4ed;
+  --text-muted: #93abd0;
+  --text-subtle: #a8bddb;
+  --border-color: #28385e;
+  --border-input: #344a7a;
+  --accent: #0891b2;
+  --accent-hover: #0e7490;
+  --accent-border: #22d3ee;
+  --accent-link: #38bdf8;
+  --accent-secondary-text: #d8b4fe;
+  --banner-gradient: linear-gradient(135deg, #0b1126, #1d1145 55%, #3b0d3c);
+  --banner-border: rgba(0, 212, 255, 0.45);
+  --table-head-bg: #141c33;
+  --table-head-text: #67e8f9;
+  --status-success-bg: #052e16;
+  --status-success-text: #4ade80;
+  --status-success-border: #22c55e;
+  --status-danger-bg: #4c0519;
+  --status-danger-text: #fda4af;
+  --status-danger-border: #f43f5e;
+  --status-warn-bg: #422006;
+  --status-warn-text: #fde047;
+  --status-warn-border: #eab308;
+  --status-info-bg: #172554;
+  --status-info-text: #7dd3fc;
+  --status-info-border: #38bdf8;
+  --status-neutral-bg: #1e293b;
+  --status-neutral-text: #cbd5e1;
+  --status-neutral-border: #64748b;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="grimdark"] {
+  color-scheme: dark;
+  --bg-page: #141312;
+  --bg-surface: #1e1c1a;
+  --bg-surface-alt: #282421;
+  --bg-elevated: #342f2a;
+  --bg-hover: #312b25;
+  --bg-input: #161412;
+  --bg-input-disabled: #221f1c;
+  --bg-sidebar-from: #130f0e;
+  --bg-sidebar-to: #221a17;
+  --bg-header: #110d0c;
+  --sidebar-active-bg: #361414;
+  --sidebar-active-text: #f3d49b;
+  --sidebar-active-border: #b8893c;
+  --text-primary: #ece3d4;
+  --text-secondary: #d1c3ae;
+  --text-muted: #ae9f89;
+  --text-subtle: #bfb19b;
+  --border-color: #4c4036;
+  --border-input: #5e4f41;
+  --accent: #8f1d1d;
+  --accent-hover: #a82424;
+  --accent-border: #b8893c;
+  --accent-link: #e5b869;
+  --accent-secondary-text: #e2c28b;
+  --banner-gradient: linear-gradient(135deg, #1b1512, #4d1414 60%, #2a1f16);
+  --banner-border: #b8893c;
+  --table-head-bg: #26201c;
+  --table-head-text: #e5b869;
+  --status-success-bg: #0f2e1c;
+  --status-success-text: #86efac;
+  --status-success-border: #15803d;
+  --status-danger-bg: #3f0e11;
+  --status-danger-text: #fca5a5;
+  --status-danger-border: #b91c1c;
+  --status-warn-bg: #3b2506;
+  --status-warn-text: #fcd34d;
+  --status-warn-border: #b45309;
+  --status-info-bg: #2d2419;
+  --status-info-text: #f3d49b;
+  --status-info-border: #b8893c;
+  --status-neutral-bg: #2b2724;
+  --status-neutral-text: #d6cfc2;
+  --status-neutral-border: #6b6156;
+  --font-body: 'Inter', 'EB Garamond', Georgia, serif;
+  --font-heading: 'Cinzel', 'EB Garamond', Georgia, serif;
+}
+
+/* --------------------------------------------------------------------------
+   3. QUY TẮC DÙNG CHUNG CHO CẢ 2 THEME TỐI (cyberpunk & grimdark)
+      Bao phủ toàn bộ text-slate/gray/zinc/neutral/stone/black, bg sáng,
+      hover sáng, border sáng, badge/banner cặp màu, form/native controls, SVG.
+   -------------------------------------------------------------------------- */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]),
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) body,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .font-sans {
+  font-family: var(--font-body) !important;
+  background-color: var(--bg-page) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="cyberpunk"] h1,
+[data-theme="cyberpunk"] h2,
+[data-theme="cyberpunk"] h3,
+[data-theme="cyberpunk"] h4,
+[data-theme="cyberpunk"] header,
+[data-theme="cyberpunk"] aside {
+  font-family: var(--font-heading) !important;
+}
+
+[data-theme="grimdark"] h1,
+[data-theme="grimdark"] h2,
+[data-theme="grimdark"] h3,
+[data-theme="grimdark"] header {
+  font-family: var(--font-heading) !important;
+  letter-spacing: 0.03em;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) ::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Header & Sidebar */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) header {
+  background: var(--bg-header) !important;
+  border-bottom: 1px solid var(--accent-border) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="cyberpunk"] header {
+  box-shadow: 0 0 18px rgba(0, 212, 255, 0.2) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) aside {
+  background: linear-gradient(180deg, var(--bg-sidebar-from), var(--bg-sidebar-to)) !important;
+  border-right: 1px solid var(--border-color) !important;
+  color: var(--text-secondary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) aside .bg-white {
+  background-color: var(--sidebar-active-bg) !important;
+  color: var(--sidebar-active-text) !important;
+  border: 1px solid var(--sidebar-active-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) aside .text-\[\#1a365d\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-\[\#1a365d\] {
+  color: var(--sidebar-active-text) !important;
+}
+
+/* Nền trang, bề mặt chính, bề mặt phụ, modal */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#f1f5f9\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#f8fafc\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) main {
+  background-color: var(--bg-page) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-white,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-white\/95:not(img) {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-50\/40,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-50\/70,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-50\/80,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-50\/60,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#f0f9ff\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#eef7ff\] {
+  background-color: var(--bg-surface-alt) !important;
+  color: var(--text-primary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-200,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-200,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-300 {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Chữ chính, chữ phụ, chữ mờ (phủ cả slate, gray, zinc, neutral, stone, black) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-black,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-950,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-\[\#111e38\] {
+  color: var(--text-primary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-600 {
+  color: var(--text-secondary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-400,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-400,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-zinc-400,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-neutral-400,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-stone-400 {
+  color: var(--text-muted) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-slate-300,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-gray-300 {
+  color: var(--text-subtle) !important;
+}
+
+/* Chữ màu nhấn & liên kết (đủ sáng trên nền tối) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-indigo-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-indigo-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-indigo-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-indigo-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-sky-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-blue-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-blue-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-blue-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-blue-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-\[\#0284c7\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:text-indigo-600:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:text-\[\#0284c7\]:hover {
+  color: var(--accent-link) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-purple-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-purple-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-violet-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-violet-700 {
+  color: var(--accent-secondary-text) !important;
+}
+
+/* Chữ mang màu ngữ nghĩa (thành công / cảnh báo / lỗi) đủ sáng trên nền tối */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-emerald-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-emerald-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-emerald-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-emerald-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-green-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-green-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-green-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-teal-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-teal-700 {
+  color: var(--status-success-text) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-rose-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-rose-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-rose-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-rose-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-rose-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-red-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-red-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-red-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-red-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:text-rose-700:hover {
+  color: var(--status-danger-text) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-amber-500,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-amber-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-amber-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-amber-800,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-amber-900,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-orange-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-orange-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-yellow-700,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .text-yellow-800 {
+  color: var(--status-warn-text) !important;
+}
+
+/* Cặp nền nhạt + chữ đậm (Badge trạng thái, Banner thông báo, Thẻ KPI nhạt) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-emerald-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-emerald-50\/70,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-emerald-50\/80,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-emerald-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-green-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-green-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-teal-50 {
+  background-color: var(--status-success-bg) !important;
+  color: var(--status-success-text) !important;
+  border-color: var(--status-success-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-rose-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-rose-50\/80,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-rose-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-red-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-red-100 {
+  background-color: var(--status-danger-bg) !important;
+  color: var(--status-danger-text) !important;
+  border-color: var(--status-danger-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-amber-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-amber-50\/80,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-amber-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-yellow-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-yellow-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-orange-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-orange-50\/70,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-orange-100 {
+  background-color: var(--status-warn-bg) !important;
+  color: var(--status-warn-text) !important;
+  border-color: var(--status-warn-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-sky-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-sky-50\/40,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-sky-50\/60,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-sky-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-blue-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-blue-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-indigo-50,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-indigo-50\/40,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-indigo-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-purple-50 {
+  background-color: var(--status-info-bg) !important;
+  color: var(--status-info-text) !important;
+  border-color: var(--status-info-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-100.text-slate-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gray-100.text-gray-600 {
+  background-color: var(--status-neutral-bg) !important;
+  color: var(--status-neutral-text) !important;
+  border-color: var(--status-neutral-border) !important;
+}
+
+/* Hover sáng (tránh lóe trắng khi di chuột vào nút/dòng bảng trên nền tối) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-slate-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-slate-50\/80:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-slate-100:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-slate-200:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-slate-300:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-gray-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-gray-100:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-sky-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-sky-50\/40:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-sky-100:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-blue-50\/40:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-indigo-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-indigo-100:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-rose-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-rose-100:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-amber-50:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .hover\:bg-amber-100:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Viền & đường kẻ chia hàng */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-slate-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-slate-200,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-slate-200\/80,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-slate-200\/90,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-slate-300,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-gray-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-gray-200,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-gray-300,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-indigo-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-sky-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .border-blue-100,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .divide-gray-100 > :not([hidden]) ~ :not([hidden]),
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--border-color) !important;
+}
+
+/* Banner & nút màu đặc (luôn giữ chữ trắng rõ ràng) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gradient-to-r.from-\[\#132968\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gradient-to-r.from-\[\#4338ca\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gradient-to-r.from-\[\#4f46e5\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-gradient-to-br.from-\[\#0f172a\] {
+  background-image: var(--banner-gradient) !important;
+  border: 1px solid var(--banner-border) !important;
+  color: var(--text-primary) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-indigo-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#0284c7\],
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-blue-600 {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--accent-border) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-indigo-600:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-\[\#0284c7\]:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-blue-600:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) button.text-white,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) button.text-white span,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-emerald-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-rose-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-amber-600,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .bg-slate-800 {
+  color: #ffffff !important;
+}
+
+/* Bảng */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) table thead tr {
+  background-color: var(--table-head-bg) !important;
+  color: var(--table-head-text) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) table tbody tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Phần tử gốc trình duyệt: input, select, option, textarea, disabled, placeholder, file, autofill, scrollbar */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) select,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) textarea {
+  background-color: var(--bg-input) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-input) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input::placeholder,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) textarea::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.9;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input:disabled,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) select:disabled,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) textarea:disabled,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input[readonly] {
+  background-color: var(--bg-input-disabled) !important;
+  color: var(--text-muted) !important;
+  opacity: 0.9;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) select option {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input[type="file"]::file-selector-button {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-input) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input:-webkit-autofill,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input:-webkit-autofill:hover,
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--text-primary) !important;
+  -webkit-box-shadow: 0 0 0 1000px var(--bg-input) inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+/* SVG biểu đồ (nhãn trục & đường lưới đọc rõ trên nền tối, giữ nguyên màu đường dữ liệu) */
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) svg text {
+  fill: var(--text-muted) !important;
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) svg line {
+  stroke: var(--border-color) !important;
+}
+
+/* ==========================================================================
+   Hệ thống Thông báo (Chuông & Trang Thông báo) — tương thích đủ 4 theme
+   ========================================================================== */
+.notif-item-read {
+  background-color: var(--bg-surface, #ffffff);
+}
+
+.notif-item-unread {
+  background-color: rgba(37, 99, 235, 0.06);
+}
+
+.notif-item:hover {
+  background-color: var(--bg-hover, #f1f5f9);
+}
+
+[data-theme="classic"] .notif-item-unread {
+  background-color: rgba(122, 28, 54, 0.08);
+}
+
+[data-theme="cyberpunk"] .notif-item-unread {
+  background-color: rgba(0, 240, 255, 0.10);
+}
+
+[data-theme="grimdark"] .notif-item-unread {
+  background-color: rgba(185, 28, 28, 0.16);
+}
+
+:is([data-theme="cyberpunk"], [data-theme="grimdark"]) .notif-dropdown {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+}

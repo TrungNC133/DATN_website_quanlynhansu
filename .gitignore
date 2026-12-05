@@ -1,0 +1,55 @@
+# ====================================================================
+# SMART AI HRM SYSTEM — .gitignore
+# ====================================================================
+
+# 1. Biến môi trường & thông tin bí mật (CHỈ giữ .env.example)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# 2. Tệp tải lên & CV ứng viên (tuyệt đối không đẩy lên Git)
+backend/private_uploads/
+backend/uploads/
+
+# 3. Python cache, môi trường ảo & kiểm thử
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+*.egg-info/
+
+# 4. Node.js / Vite / TypeScript build & dependencies
+node_modules/
+frontend/hrm-frontend/node_modules/
+frontend/hrm-frontend/dist/
+frontend/hrm-frontend/.vite/
+*.tsbuildinfo
+
+# 5. Ghi chú nội bộ, file nháp & tài liệu xuất cho NotebookLM
+scratch/
+TIEN_DO_*.md
+cauhoi.md
+traloi.md
+xongviec.md
+docs_for_report/
+
+# 6. Log, dữ liệu tạm, IDE & Hệ điều hành
+*.log
+*.tmp
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

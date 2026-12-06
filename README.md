@@ -175,7 +175,6 @@ pytest backend/tests
 
 ## 7. Thông tin tác giả
 
-- **Sinh viên thực hiện:** `[Họ và tên sinh viên]` — MSSV: `[MSSV]` — Lớp: `[Lớp]`
-- **Giảng viên hướng dẫn:** `[Học hàm/học vị, Họ và tên GVHD]`
+- **Sinh viên thực hiện:** `Nguyễn Chí Trung` — MSSV: `2251220085` — Lớp: `22CT2`
 - **Đơn vị:** Khoa Công nghệ Thông tin — Trường Đại học Kiến trúc Đà Nẵng
 - **GitHub:** [TrungNC133/DATN_website_quanlynhansu](https://github.com/TrungNC133/DATN_website_quanlynhansu)
